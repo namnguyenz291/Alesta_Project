@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Roboto&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Roboto&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- bootstap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+
+
+    <link rel="stylesheet" href="style1.css" type="text/css">
+    <title>Altesa &#8211; Villa &amp; Resort Elementor Template Kit</title>
+</head>
+
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"></script>
+    <div class="to-top" id="to-top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </div>
+    <header class="header">
+        <div class="header-container " id="headerContainer">
+            <div class="overlay-dark">
+                <div class="header-top-container">
+                    <div class="container">
+                        <div class="mobie-menu" id="mobie-menu">
+                            <div class="row">
+                                <div class="col-6"> <a href=""><img class="header-logo" src="images/Logo-Dark-1.png"
+                                            alt="logo"></a></div>
+                                <div class="col-6 d-flex justify-content-end align-items-center"><button
+                                        onclick="closeMenu()" class="close-button"><i class="fa-solid fa-xmark"></i>
+                                    </button></div>
+                            </div>
+                            <nav class="menu">
+                                <ul class="mobie-main-menu">
+                                    <li><a href="">Home</a></li>
+                                    <li><a href="">About</a></li>
+                                    <li id="li-has-child-1" class="has-child" onclick="toggleMenu(1)">Our
+                                        Villas
+                                        <div class="temp"></div>
+                                        <ul class="sub-menu" id="sub-menu-1">
+                                            <li><a href="">Our Villas</a></li>
+                                            <li><a href="">Villa Details</a></li>
+                                        </ul>
+                                    </li>
+                                    <li id="li-has-child-2" class="has-child" onclick="toggleMenu(2)">Pages
+                                        <div class="temp"></div>
+                                        <ul class="sub-menu" id="sub-menu-2">
+                                            <li><a href="">Our Staff</a></li>
+                                            <li><a href="">Pricing Package</a></li>
+                                            <li><a href="">Galary</a></li>
+                                            <li><a href="">Testimonials</a></li>
+                                            <li><a href="">FAQ</a></li>
+                                            <li><a href="">404 Page</a></li>
+                                            <li><a href="">Comming Soon</a></li>
+                                        </ul>
+                                    </li>
+                                    <li id="li-has-child-3" class="has-child" onclick="toggleMenu(3)">Blog
+                                        <div class="temp"></div>
+                                        <ul class="sub-menu" id="sub-menu-3">
+                                            <li><a href="">Blog</a></li>
+                                            <li><a href="">Single Blog</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="">Contact</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-2 col-6 ps-4 ps-md-0">
+                                <a href=""><img class="header-logo" src="images/Logo-White.png" alt="logo"></a>
+                            </div>
+                            <div class="col-6 pe-4 d-flex justify-content-end align-items-center d-md-none">
+                                <button id="menu-bar" onclick="toogleMainMenu()" class="menu-bar"><i
+                                        class="fa-solid fa-bars "></i></button>
+                            </div>
+                            <div class="col-md-8 d-flex justify-content-center">
+                                <nav class="menu">
+                                    <ul class="main-menu">
+                                        <li><a href="">Home</a></li>
+                                        <li><a href="">About</a></li>
+                                        <li><a class="has-child" href="">Our Villas</a>
+                                            <div class="temp"></div>
+                                            <ul class="sub-menu">
+                                                <li><a href="">Our Villas</a></li>
+                                                <li><a href="">Villa Details</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="" class="has-child">Pages</a>
+                                            <div class="temp"></div>
+                                            <ul class="sub-menu">
+                                                <li><a href="">Our Staff</a></li>
+                                                <li><a href="">Pricing Package</a></li>
+                                                <li><a href="">Galary</a></li>
+                                                <li><a href="">Testimonials</a></li>
+                                                <li><a href="">FAQ</a></li>
+                                                <li><a href="">404 Page</a></li>
+                                                <li><a href="">Comming Soon</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a class="has-child" href="">Blog</a>
+                                            <div class="temp"></div>
+                                            <ul class="sub-menu">
+                                                <li><a href="">Blog</a></li>
+                                                <li><a href="">Single Blog</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="">Contact</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="col-md-2">
+                                <button class="reserve-button">Reserve Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-middle-container ">
+                    <div class="container">
+                        <h1 class="main-title  text-md-nowrap ">Experiences The Dream <span
+                                class="vacation-color cor-font">Vacation</span>
+                            At
+                            Altesta
+                        </h1>
+                        <p class="small-title"> Excapse To Paradise In Our Luxurious Villas & Resorts</p>
+                    </div>
+                </div>
+                <form class="check-form">
+                    <div class="container">
+                        <div class="form-wrapper d-md-flex flex-wrap justify-content-between align-items-center">
+                            <input type="text" class="form-control glass-input" placeholder="Check In" id="checkin"
+                                name="checkIn">
+                            <input type="text" class="form-control glass-input" placeholder="Check Out" id="checkout"
+                                name="checkOut">
+                            <input type="number" class="form-control glass-input" placeholder="Number of Guests"
+                                name="noGuest">
+                            <div class="custom-select">
+                                <select class="form-select glass-input " name="selectVilla">
+                                    <option class="select-villa" value="" disabled selected hidden>Select Villa</option>
+                                    <option>Whispering Pines Villa</option>
+                                    <option>Mountain Serenity Villa</option>
+                                    <option>Modern Bliss Villa</option>
+                                </select>
+                                <i class="fa-solid fa-caret-down custom-caret"></i>
+
+                            </div>
+                            <button type="submit" class="btn book-now-button">Book Now</button>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="section introduction-alesta">
+            <div class="container">
+                <div class="row mb-5 ">
+                    <div class="col-md-5 mb-3">
+                        <div class="about-us">
+                            <p class="section-small-title">About us</p>
+                            <h1 class="section-title">Welcome To,
+                                <span class="cor-font">Altesa</span>
+                                The best Destination For Tranquility
+                            </h1>
+                            <button class="more-about-button mt-3">More About Us</button>
+                        </div>
+                    </div>
+
+                    <div class="col-md-7">
+                        <div class="short-introduction ps-md-2 pe-md-2">
+                            <p>Altesa was founded in 1990 with a vision to create exceptional hospitality experiences
+                                that combine natural beauty with world-class amenities and service. Our commitment to
+                                excellence is reflected in every aspect of our properties, from the thoughtfully
+                                designed architecture to the lush landscaped gardens.</p>
+
+                        </div>
+                        <div class="horizontal"> </div>
+                        <div class="row text-md-start text-center">
+                            <div class="col-md-4 figuration-alesta ">
+                                <h2>150 K+</h2>
+                                <p>Guest Are Served</p>
+                            </div>
+
+                            <div class="col-md-4 figuration-alesta">
+                                <h2>25</h2>
+                                <p>Villas & Resort</p>
+                            </div>
+
+                            <div class="col-md-4 figuration-alesta">
+                                <h2>12 +</h2>
+                                <p>Locations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-5">
+                        <div class="about-us-img-1 mb-5">
+                            <div class="about-us-img-1-over-lay">
+                                <div class="play-video">
+                                    <button class="play-video-button"> <i class="fa-solid fa-play"></i></button>
+                                    <p>Play video</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="about-us-img-2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section vila-exploration">
+            <div class="container">
+                <p class="section-small-title">Our Villas</p>
+                <h1 class="section-title">Explore Our Best Vilass For An <span class="cor-font"> Unforgettable</span>
+                    Vacation</h1>
+                <div class="row d-flex align-items-stretch mt-md-4 mt-4">
+                    <div class="col-md-4 mb-3">
+                        <article class="each-vila h-100">
+                            <div class="vila-image ">
+                                <img src="images\Our Villas - 1.jpg" alt="Whispering Pines Villa">
+                                <div class="vila-tag">
+                                    Denpasar
+                                </div>
+                            </div>
+
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <div class="vila-details ">
+                                <h2 class="vila-name">Whispering Pines Villa</h2>
+                                <ul class="each-detail">
+                                    <li class="me-2"><span><i class="fa-solid fa-bed me-1"></i> </span> <span>4
+                                            Beds</span></li>
+                                    <li class="me-2"><span><i class="fa-solid fa-bath me-1"></i> </span> <span>4
+                                            Beds</span></li>
+                                    <li><span><i class="fa-solid fa-users me-1"></i></i> </span> <span>12 Guests</span>
+                                    </li>
+                                </ul>
+                                <p> Lorem ispum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                                    ullamcorper mattis, pulvinar</p>
+                                <div class="horizontal-unfoget"></div>
+                            </div>
+                            <div class="price">
+                                <div class="row">
+                                    <div class="col-md-7 col-6">
+                                        <p><span class="each-price">$150.00</span> /Night</p>
+                                    </div>
+                                    <div class="col-md-5 col-6 text-end"><button class="more-detail-button">More
+                                            Details</button>
+                                    </div>
+                                </div>
+
+
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <article class="each-vila h-100">
+                            <div class="vila-image ">
+                                <img src="images\Our Villas - 2.jpg" alt="Whispering Pines Villa">
+                                <div class="vila-tag">
+                                    Bangdung
+                                </div>
+                            </div>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-duotone fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                            <div class="vila-details ">
+                                <h2 class="vila-name">Mountain Serenity Villa</h2>
+                                <ul class="each-detail">
+                                    <li class="me-2"><span><i class="fa-solid fa-bed me-1"></i> </span> <span>6
+                                            Beds</span>
+                                    </li>
+                                    <li class="me-2"><span><i class="fa-solid fa-bath me-1"></i> </span> <span>4
+                                            Beds</span>
+                                    </li>
+                                    <li class="me-2"><span><i class="fa-solid fa-users me-1"></i></i> </span> <span>14
+                                            Guests</span></li>
+                                </ul>
+                                <p> Lorem ispum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                                    ullamcorper mattis, pulvinar</p>
+                                <div class="horizontal-unfoget"></div>
+                            </div>
+                            <div class="price">
+                                <div class="row">
+                                    <div class="col-md-7 col-6">
+                                        <p><span class="each-price">$165.00</span> /Night</p>
+                                    </div>
+                                    <div class="col-md-5 col-6 text-end"><button class="more-detail-button">More
+                                            Details</button></div>
+                                </div>
+
+
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="each-vila h-100">
+                            <div class="vila-image ">
+                                <img src="images/Out vilass - 3.jpg" alt="Whispering Pines Villa">
+                                <div class="vila-tag">
+                                    Tangerang
+                                </div>
+                            </div>
+                            <div class="star">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="vila-details ">
+                                <h2 class="vila-name">Modern Bliss Villa</h2>
+                                <ul class="each-detail">
+                                    <li class="me-2"><span><i class="fa-solid fa-bed me-1"></i> </span> <span>7
+                                            Beds</span>
+                                    </li>
+                                    <li class="me-2"><span><i class="fa-solid fa-bath me-1"></i> </span> <span>5
+                                            Beds</span>
+                                    </li>
+                                    <li class="me-2"><span><i class="fa-solid fa-users me-1"></i></i> </span> <span>15
+                                            Guests</span></li>
+                                </ul>
+                                <p> Lorem ispum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec
+                                    ullamcorper mattis, pulvinar</p>
+                                <div class="horizontal-unfoget"></div>
+                            </div>
+                            <div class="price">
+                                <div class="row">
+                                    <div class="col-md-7 col-6">
+                                        <p><span class="each-price">$170.00</span> /Night</p>
+                                    </div>
+                                    <div class="col-md-5 col-6 text-end"><button class="more-detail-button">More
+                                            Details</button></div>
+                                </div>
+
+
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="section memory">
+            <div class="container ">
+                <div class="memory-content mb-5 ">
+                    <div class="row d-flex align-items-center">
+                        <div class="col-md-8 col-12 pe-5 mb-4 ">
+                            <h1>Create Beautiful <span class="cor-font">Memories</span> Full of Tranquility, Book Your
+                                Villa Now</h1>
+                        </div>
+                        <div class="col-md-4 col-12   text-left d-flex justify-content-md-around">
+                            <button class="memory-book-now">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section why-choose-us ">
+            <div class="container">
+                <div class="row ">
+                    <div class="col-md-6  pe-5 order-md-1 order-2">
+                        <div class="why-choose-img position-relative">
+                            <img class="main-img" src="images/Why choose us - 1.jpg" alt="">
+                            <img class="over-play" src="images/Why choose us - 2.jpg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-md-6 ps-5 pe-5  mb-5 order-md-2 order-1 ">
+                        <p class="section-small-title">Why Chose Us ?</p>
+                        <h1 class="section-title">Reasons To Make Luxe Your Place Of <span
+                                class="cor-font">Tranquility</span></h1>
+
+                        <div class="reason-details ">
+                            <div class="row ">
+                                <div class="col-md-1">
+                                    <span class="dot "><i class="fa-solid fa-circle "></i></span>
+                                </div>
+                                <div class="col-md-11 ps-md-4">
+                                    <h2 class="reason">Beautiful Architecture</h2>
+                                    <p>Lorem ispum dolor sit amet, consectetur adipiscing elit. Ut elit tellus,
+                                        luctus nec
+                                        ullamcorper mattis,pulvinar</p>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" reason-details">
+                            <div class="row">
+                                <div class="col-md-1"><span class="dot me-3"><i class="fa-solid fa-circle"></i></span>
+                                </div>
+                                <div class="col-md-11 ps-md-4">
+                                    <h2 class="reason">Unparalleled Service</h2>
+                                    <p>Lorem ispum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                                        nec
+                                        ullamcorper mattis,pulvinar</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class=" reason-details">
+                            <div class="row">
+                                <div class="col-md-1"><span class="dot me-3"><i class="fa-solid fa-circle"></i></span>
+                                </div>
+                                <div class="col-md-11 ps-md-4">
+                                    <h2 class="reasion-details">Exclusive Amenities</h2>
+                                    <p>Lorem ispum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                                        nec
+                                        ullamcorper mattis,pulvinar</p>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class=" reason-details">
+                            <div class="row">
+                                <div class="col-md-1"> <span class="dot me-3"><i class="fa-solid fa-circle"></i></span>
+                                </div>
+                                <div class="col-md-11 ps-md-4">
+                                    <h2 class="reason">Best Price Guarentee</h2>
+                                    <p>Lorem ispum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus
+                                        nec
+                                        ullamcorper mattis,pulvinar</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <section class="section amenities">
+            <div class="container p-4 pt-5">
+                <div class="row mb-5 g-4 ">
+                    <div class="col-md-6">
+                        <p class="section-small-title">Amenities</p>
+                        <h1 class="section-title">We Offer Luxurious <span class="cor-font">Amenities</span> Just For
+                            You!</h1>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="line line-1">
+                            <div class="amentites-icon amenties-icon-1"><i class="fa-solid fa-water-ladder fa-xl"></i>
+                            </div>
+                            <p>Private Pools</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3   ">
+                        <div class="line">
+                            <div class="amentites-icon"><i class="fa-solid fa-spa fa-xl"></i></div>
+                            <p>Spa Services</p>
+                        </div>
+                    </div>
+
+
+                    <div class="col-md-3   ">
+                        <div class="line">
+                            <div class="amentites-icon"><i class="fa-solid fa-golf-ball-tee fa-xl"></i></div>
+                            <p>Golf Courses</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3    ">
+                        <div class="line">
+                            <div class="amentites-icon"><i class="fa-solid fa-dumpster fa-xl"></i></div>
+                            <p>Housekeeping</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3 ">
+                        <div class="line">
+                            <div class="amentites-icon"><i class="fa-solid fa-martini-glass-citrus fa-xl"></i></div>
+                            <p>Restaurant-Mini Bar</p>
+                        </div>
+                    </div>
+                    <div class="col-md-3  ">
+                        <div class="line">
+                            <div class="amentites-icon"><i class="fa-solid fa-dumbbell fa-xl"></i></div>
+                            <p>Quality Gym</p>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+
+        </section>
+        <section class="section our-gallery">
+            <p class="section-small-title">Our Gallery</p>
+            <h1 class="section-title">Some Of Our Photo <span class="cor-font">Galleries</span></h1>
+            <div class="container">
+                <div class="row mb-5 d-flex align-items-stretch h-100">
+                    <div class="col-md-6 col-12  photo-1"></div>
+                    <div class="col-md-3 col-12 photo-2">
+                    </div>
+                    <div class="col-md-3 col-12 photo-3"></div>
+                    <div class="col-md-3 col-12 photo-4"></div>
+
+                    <div class="col-md-3 col-12 photo-5"></div>
+                    <div class="col-md-6 col-12 photo-6">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="section testimonials ms-3 me-3 ">
+            <div class="container">
+                <div class="title mb-md-5 mb-5">
+                    <p class="section-small-title"> Testimonials</p>
+                    <h1 class="section-title">What Guests <span class="cor-font ">Saying ?</span> </h1>
+                </div>
+
+                <div class="carousel-wrapper overflow-hidden">
+                    <div class="row flex-nowrap mb-5" id="carouselTrack">
+
+                        <!-- <div class="col-md-3 ">
+                                <article class="guest-sayings-detail">
+                                    <div class="row mb-3">
+                                        <div class="col-md-4  col-4 rounded-circle"><img class="rounded-circle w-100"
+                                                src="images/Customer 1.jpg" alt=""></div>
+                                        <div class="col-md-8 col-8">
+                                            <p class="cus-name mb-md-0">Dale Mendoza</p>
+                                            <p class="cus-tag">Our Customer</p>
+                                        </div>
+                                    </div>
+                                    <div class="saying-content">
+                                        <p>"Our family vacation at this villa exceeded all our expectations. The spacious
+                                            rooms
+                                            and well-equipped kitchen made us feel right at home. The kids loved the
+                                            dedicated
+                                            play area and the beach access, while we enjoyed the spa services."</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col-md-3  ">
+                                <article class="guest-sayings-detail">
+                                    <div class="row mb-3">
+                                        <div class="col-md-4  rounded-circle"><img class="rounded-circle w-100"
+                                                src="images/Customer 1.jpg" alt=""></div>
+                                        <div class="col-md-8">
+                                            <p class="cus-name mb-md-0">Dale Mendoza</p>
+                                            <p class="cus-tag">Our Customer</p>
+                                        </div>
+                                    </div>
+                                    <div class="saying-content">
+                                        <p>"2Our family vacation at this villa exceeded all our expectations. The spacious
+                                            rooms
+                                            and well-equipped kitchen made us feel right at home. The kids loved the
+                                            dedicated
+                                            play area and the beach access, while we enjoyed the spa services."</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col-md-3   ">
+                                <article class="guest-sayings-detail ">
+                                    <div class="row mb-3">
+                                        <div class="col-md-4  rounded-circle"><img class="rounded-circle w-100"
+                                                src="images/Customer 1.jpg" alt=""></div>
+                                        <div class="col-md-8">
+                                            <p class="cus-name mb-md-0">Dale Mendoza</p>
+                                            <p class="cus-tag">Our Customer</p>
+                                        </div>
+                                    </div>
+                                    <div class="saying-content">
+                                        <p>"3Our family vacation at this villa exceeded all our expectations. The spacious
+                                            rooms
+                                            and well-equipped kitchen made us feel right at home. The kids loved the
+                                            dedicated
+                                            play area and the beach access, while we enjoyed the spa services."</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col-md-3  ">
+                                <article class="guest-sayings-detail">
+                                    <div class="row mb-3">
+                                        <div class="col-md-4  rounded-circle"><img class="rounded-circle w-100"
+                                                src="images/Customer 1.jpg" alt=""></div>
+                                        <div class="col-md-8">
+                                            <p class="cus-name mb-md-0">Dale Mendoza</p>
+                                            <p class="cus-tag">Our Customer</p>
+                                        </div>
+                                    </div>
+                                    <div class="saying-content">
+                                        <p>"4Our family vacation at this villa exceeded all our expectations. The spacious
+                                            rooms
+                                            and well-equipped kitchen made us feel right at home. The kids loved the
+                                            dedicated
+                                            play area and the beach access, while we enjoyed the spa services."</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col-md-3 ">
+                                <article class="guest-sayings-detail">
+                                    <div class="row mb-3">
+                                        <div class="col-md-4  rounded-circle"><img class="rounded-circle w-100"
+                                                src="images/Customer 1.jpg" alt=""></div>
+                                        <div class="col-md-8">
+                                            <p class="cus-name mb-md-0">Dale Mendoza</p>
+                                            <p class="cus-tag">Our Customer</p>
+                                        </div>
+                                    </div>
+                                    <div class="saying-content">
+                                        <p>"5Our family vacation at this villa exceeded all our expectations. The spacious
+                                            rooms
+                                            and well-equipped kitchen made us feel right at home. The kids loved the
+                                            dedicated
+                                            play area and the beach access, while we enjoyed the spa services."</p>
+                                    </div>
+                                </article>
+                            </div>
+                            <div class="col-md-3 ">
+                                <article class="guest-sayings-detail">
+                                    <div class="row mb-3">
+                                        <div class="col-md-4  rounded-circle"><img class="rounded-circle w-100"
+                                                src="images/Customer 1.jpg" alt=""></div>
+                                        <div class="col-md-8">
+                                            <p class="cus-name mb-md-0">Dale Mendoza</p>
+                                            <p class="cus-tag">Our Customer</p>
+                                        </div>
+                                    </div>
+                                    <div class="saying-content">
+                                        <p>"6Our family vacation at this villa exceeded all our expectations. The spacious
+                                            rooms
+                                            and well-equipped kitchen made us feel right at home. The kids loved the
+                                            dedicated
+                                            play area and the beach access, while we enjoyed the spa services."</p>
+                                    </div>
+                                </article>
+                            </div> -->
+                    </div>
+                </div>
+
+                <div class="row d-flex justify-content-center">
+                    <button class="to-left me-2"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="to-right"> <i class="fa-solid fa-chevron-right"></i>
+
+                </div>
+
+            </div>
+            <script type="text/javascript">
+                // const blocks = document.querySelectorAll('.item');
+                // const total = blocks.length;
+
+                // let visibleBlocks = [0, 1, 2, 3];
+
+                // function updateBlocks() {
+                //     const removed = visibleBlocks.shift();
+                //     blocks[removed].classList.remove('active');
+
+                //     const lastIndex = visibleBlocks[visibleBlocks.length - 1];
+
+                //     let nextIndex = lastIndex + 1;
+                //     if (nextIndex >= total) {
+                //         nextIndex = 0;
+                //     }
+
+                //     visibleBlocks.push(nextIndex);
+                //     blocks[nextIndex].classList.add('active')
+                // }
+
+                // setInterval(updateBlocks, 2000);
+
+
+            </script>
+
+            </div>
+
+
+
+        </section>
+        <section class="section news">
+
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-md">
+                        <p class="section-small-title">Blog & News</p>
+                        <h1 class="section-title">Our Latest <span class="cor-font">Blog </span>& News</h1>
+                    </div>
+                    <div class="col-md d-flex justify-content-md-end align-items-end pb-4 justify-content-start">
+                        <a href=""><button class="view-all">View All</button></a>
+                    </div>
+
+                </div>
+                <div class="row">
+                    <div class="col-md mb-5 ">
+                        <div class="blog-1 position-relative">
+                            <div class="blog-content">
+                                <h2 class="blog-title"><a href="">10 Ways Villas Make Your Holiday Enjoyable</a>
+                                </h2>
+                                <p><i class="fa-solid fa-clock fa-xs"></i> June 13,2024</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-md mb-5">
+                        <div class="blog-2 position-relative">
+                            <div class="blog-content">
+                                <h2 class="blog-title"><a href="">Top 8 Destination & Villas You Must Visit In
+                                        2024</a></h2>
+                                <p><i class="fa-solid fa-clock fa-xs"></i> June 13,2024</p>
+                            </div>
+
+                        </div>
+                    </div>
+                    <div class="col-md mb-5">
+                        <div class="blog-3 position-relative">
+                            <div class="blog-content">
+                                <h2 class="blog-title"><a href="">Plan Your Days And Weeks To Allocate Time For
+                                        Family</a></h2>
+                                <p><i class="fa-solid fa-clock fa-xs"></i>June 8,2024</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+
+
+
+
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="row mb-md-5 ms-md-0 ms-md-0 ms-2 me-2">
+                <div class="col-md-4 col-12 mb-5 footer-intro">
+                    <div class="footer-logo">
+                        <a href="#"><img src="images/Logo-White.png" alt="logo"></a>
+                    </div>
+                    <p class="mb-4">Welcome to Villa Paradise, where luxury meets tranquility in the most breathtaking
+                        locations
+                        around the world.</p>
+                    <form action="">
+                        <div class="subs-form">
+                            <div class="input-email"><input type="email" value="Your Email Address" name="email">
+                            </div>
+                            <div class="subs-button-container"><button class="subs-button" name="submitButton"
+                                    type="submit">Subcribe</button></div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="col-md-2 col-12 mb-5 ">
+                    <h2>Quick Menu</h2>
+                    <ul class="quick-menu">
+                        <li><a href="">Home</a></li>
+                        <li><a href="">About</a></li>
+                        <li><a href="">Our Villas</a></li>
+                        <li><a href="">Blog</a></li>
+                        <li><a href="">Contat Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 col-12 mb-5">
+                    <h2>Support</h2>
+                    <ul class="support-menu">
+                        <li><a href="">FAQ</a></li>
+                        <li><a href="">Privacy & Cookies</a></li>
+                        <li><a href="">Legal</a></li>
+                        <li><a href="">Acessibility</a></li>
+                        <li><a href="">Sitemap</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 col-12 mb-5">
+                    <h2>Contact Info</h2>
+                    <ul class="contact-menu">
+                        <li><a href="">A : Building W 13th Parks Suite 559,Denver</a></li>
+                        <li><a href="">P : +0(555) 123 45 67</a></li>
+                        <li><a href="">E : altesta@support.com</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2 col-12 mb-5">
+                    <h2>Social Media</h2>
+                    <ul class="social-menu">
+                        <li><a href=""><i class="fa-brands fa-facebook facebook"></i><span
+                                    class="li-center">FaceBook</span></a></li>
+                        <li><a href=""><i class="fa-brands fa-instagram"></i><span class="li-center">Instagam</span></a>
+                        </li>
+                        <li><a href=""><i class="fa-brands fa-twitter"></i><span class="li-center">Twiter</span></a>
+                        </li>
+                        <li><a href=""><i class="fa-brands fa-youtube"></i></i><span
+                                    class="li-center">Youtube</span></a></li>
+
+                    </ul>
+                </div>
+
+
+            </div>
+            <div class="bottom-footer">
+                <div class="content">
+                    <div class="row ms-md-0 ms-md-0 ms-2 me-2">
+                        <div class="col-md col-12 ">
+                            <p>Copyright &copy; 2024 All rights reserved</p>
+                        </div>
+                        <div class="col-md d-md-flex justify-content-md-end col-12">
+                            <p>Villa & Resort Template Kit by codeinsolutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
